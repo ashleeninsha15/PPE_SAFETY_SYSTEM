@@ -1,0 +1,23 @@
+venv/
+__pycache__/
+*.pyc
+
+# Datasets and runs
+dataset/
+runs/
+
+# Logs and generated data
+logs/
+violations/
+face_database/
+
+# Model weights
+*.pt
+models/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
